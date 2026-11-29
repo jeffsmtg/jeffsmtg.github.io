@@ -1,13 +1,13 @@
 {
-  "built": "2026-11-28T08:16:34-0600",
+  "built": "2026-11-29T07:53:46-0600",
   "oracles": 34595,
   "printings": 103954,
   "cards": 34595,
   "reserved": 571,
   "sealed": 432,
   "sets": 694,
-  "caption": "Prices as of Nov 28, 2026 (America/Chicago time): card prices are TCGplayer market prices from Scryfall bulk data (Nov 28, 4:06 AM CST). A few clearly bad USD quotes (a tiny dollar price next to a large euro price, mostly Summer Magic) were omitted and not replaced. Sealed prices are from TCGCSV (Nov 28, 7:39 AM CST). Tournament deck rates from MTGTop8 (prior snapshot); Commander deck rates from EDHREC (Nov 28, 8:07 AM CST), for cards this site has fetched.",
-  "catalog_bytes_gz": 1993967,
+  "caption": "Prices as of Nov 29, 2026 (America/Chicago time): card prices are TCGplayer market prices from Scryfall bulk data (Nov 29, 4:06 AM CST). A few clearly bad USD quotes (a tiny dollar price next to a large euro price, mostly Summer Magic) were omitted and not replaced. Sealed prices are from TCGCSV (Nov 29, 7:39 AM CST). Tournament deck rates from MTGTop8 (prior snapshot); Commander deck rates from EDHREC (Nov 29, 7:52 AM CST), for cards this site has fetched.",
+  "catalog_bytes_gz": 1955967,
   "ids_bytes_gz": 1663024,
   "omitted_prices": [
     {
@@ -27,6 +27,15 @@
       "eur": "2985.84",
       "reason": "usd omitted: tiny USD next to large EUR (likely a bad quote; not replaced)",
       "id": "6739a5bb-5ed7-4f15-affb-4170239d997a"
+    },
+    {
+      "name": "Disintegrate",
+      "set": "sum",
+      "cn": "142",
+      "usd": "1.00",
+      "eur": "575.00",
+      "reason": "usd omitted: tiny USD next to large EUR (likely a bad quote; not replaced)",
+      "id": "00b016d7-e7ac-4958-b21e-82324b001369"
     },
     {
       "name": "Dwarven Warriors",
@@ -137,6 +146,15 @@
       "id": "652bd781-1a48-42c1-9aff-f9050a9285d6"
     },
     {
+      "name": "Uthden Troll",
+      "set": "sum",
+      "cn": "182",
+      "usd": "1.00",
+      "eur": "350.00",
+      "reason": "usd omitted: tiny USD next to large EUR (likely a bad quote; not replaced)",
+      "id": "68c14c36-7ef6-476a-99dd-72f984117e32"
+    },
+    {
       "name": "Wall of Ice",
       "set": "sum",
       "cn": "225",
@@ -156,12 +174,12 @@
   },
   "os_note": "Old School 93/94 legal means the card has a paper printing in the Eternal Central (North American) set list: Alpha, Beta, Unlimited, Revised (including Summer Magic and Foreign Black Border), Arabian Nights, Antiquities, Legends, The Dark, and Fallen Empires. This is not the Swedish list, which omits Fallen Empires. Banned and restricted tags follow Scryfall's Old School listings; Power Nine cards that Scryfall left untagged are marked restricted, matching the rest of the Power Nine.",
   "source_times": {
-    "edhrec_lists": "2026-11-28T07:39:10.738001-06:00",
-    "scryfall": "2026-11-28T10:06:25.596000+00:00",
-    "goldfish": "2026-11-28T07:39:25.635961-06:00",
-    "tcgcsv": "2026-11-28T07:39:28.203159-06:00",
-    "catalog": "2026-11-28T08:03:57.996429-06:00",
-    "edhrec": "2026-11-28T08:07:40.970909-06:00"
+    "edhrec_lists": "2026-11-29T07:39:26.116605-06:00",
+    "scryfall": "2026-11-29T10:06:25.324000+00:00",
+    "goldfish": "2026-11-29T07:39:41.897138-06:00",
+    "tcgcsv": "2026-11-29T07:39:44.629306-06:00",
+    "catalog": "2026-11-29T07:51:00.805922-06:00",
+    "edhrec": "2026-11-29T07:52:23.949370-06:00"
   },
   "seo_pages": 51
 }
