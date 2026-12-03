@@ -1,13 +1,13 @@
 {
-  "built": "2026-12-02T07:52:05-0600",
+  "built": "2026-12-03T08:21:29-0600",
   "oracles": 34595,
   "printings": 103955,
   "cards": 34595,
   "reserved": 571,
   "sealed": 434,
   "sets": 694,
-  "caption": "Prices as of Dec 2, 2026 (America/Chicago time): card prices are TCGplayer market prices from Scryfall bulk data (Dec 2, 4:06 AM CST). A few clearly bad USD quotes (a tiny dollar price next to a large euro price, mostly Summer Magic) were omitted and not replaced. Sealed prices are from TCGCSV (Dec 2, 7:37 AM CST). Tournament deck rates from MTGTop8 (Dec 2, 7:45 AM CST); Commander deck rates from EDHREC (Dec 2, 7:47 AM CST), for cards this site has fetched.",
-  "catalog_bytes_gz": 2008760,
+  "caption": "Prices as of Dec 3, 2026 (America/Chicago time): card prices are TCGplayer market prices from Scryfall bulk data (Dec 3, 4:06 AM CST). A few clearly bad USD quotes (a tiny dollar price next to a large euro price, mostly Summer Magic) were omitted and not replaced. Sealed prices are from TCGCSV (Dec 3, 7:44 AM CST). Tournament deck rates from MTGTop8 (Dec 3, 8:00 AM CST); Commander deck rates from EDHREC (Dec 3, 8:10 AM CST), for cards this site has fetched.",
+  "catalog_bytes_gz": 2008946,
   "ids_bytes_gz": 1663039,
   "omitted_prices": [
     {
@@ -36,15 +36,6 @@
       "eur": "575.00",
       "reason": "usd omitted: tiny USD next to large EUR (likely a bad quote; not replaced)",
       "id": "00b016d7-e7ac-4958-b21e-82324b001369"
-    },
-    {
-      "name": "Dragon Whelp",
-      "set": "sum",
-      "cn": "143",
-      "usd": "100.00",
-      "eur": "12600.00",
-      "reason": "usd omitted: tiny USD next to large EUR (likely a bad quote; not replaced)",
-      "id": "7178a1de-741d-49f1-b199-be772c82ad36"
     },
     {
       "name": "Dwarven Warriors",
@@ -183,13 +174,13 @@
   },
   "os_note": "Old School 93/94 legal means the card has a paper printing in the Eternal Central (North American) set list: Alpha, Beta, Unlimited, Revised (including Summer Magic and Foreign Black Border), Arabian Nights, Antiquities, Legends, The Dark, and Fallen Empires. This is not the Swedish list, which omits Fallen Empires. Banned and restricted tags follow Scryfall's Old School listings; Power Nine cards that Scryfall left untagged are marked restricted, matching the rest of the Power Nine.",
   "source_times": {
-    "edhrec_lists": "2026-12-02T07:37:46.557708-06:00",
-    "scryfall": "2026-12-02T10:06:59.787000+00:00",
-    "tcgcsv": "2026-12-02T07:37:54.458350-06:00",
-    "goldfish": "2026-12-02T07:37:57.452202-06:00",
-    "top8": "2026-12-02T07:45:37.687861-06:00",
-    "catalog": "2026-12-02T07:46:13.652640-06:00",
-    "edhrec": "2026-12-02T07:47:51.730089-06:00"
+    "scryfall": "2026-12-03T10:06:53.500000+00:00",
+    "edhrec_lists": "2026-12-03T07:44:42.735798-06:00",
+    "tcgcsv": "2026-12-03T07:44:48.166579-06:00",
+    "goldfish": "2026-12-03T07:44:54.083343-06:00",
+    "top8": "2026-12-03T08:00:41.478851-06:00",
+    "catalog": "2026-12-03T08:05:36.801707-06:00",
+    "edhrec": "2026-12-03T08:10:10.185344-06:00"
   },
   "seo_pages": 51
 }
